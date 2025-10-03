@@ -1,0 +1,1249 @@
+[
+    {
+        "id": 1,
+        "question": "Which tag is used to define a client-side script in HTML?",
+        "options": [
+            "<script>",
+            "<style>",
+            "<meta>",
+            "<code>"
+        ],
+        "answer": "<script>"
+    },
+    {
+        "id": 2,
+        "question": "A man buys an article for ₹240 and sells it for ₹300. Find the profit percentage.",
+        "options": [
+            "20%",
+            "22.5%",
+            "25%",
+            "30%"
+        ],
+        "answer": "25%"
+    },
+    {
+        "id": 3,
+        "question": "Which attribute is used to specify an image source in HTML?",
+        "options": [
+            "href",
+            "src",
+            "link",
+            "data"
+        ],
+        "answer": "src"
+    },
+    {
+        "id": 4,
+        "question": "Which CSS layout system provides two-dimensional control (rows and columns)?",
+        "options": [
+            "Flexbox",
+            "Grid",
+            "Float",
+            "Inline-block"
+        ],
+        "answer": "Grid"
+    },
+    {
+        "id": 5,
+        "question": "Which of the following is a void element in HTML?",
+        "options": [
+            "<div>",
+            "<img>",
+            "<p>",
+            "<span>"
+        ],
+        "answer": "<img>"
+    },
+    {
+        "id": 6,
+        "question": "Which Bootstrap class makes a button primary-colored?",
+        "options": [
+            "btn-main",
+            "btn-default",
+            "btn-primary",
+            "btn-blue"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 7,
+        "question": "Which element is used to embed video in HTML5?",
+        "options": [
+            "<media>",
+            "<video>",
+            "<source>",
+            "<iframe>"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 8,
+        "question": "What is the Bootstrap Grid System based on?",
+        "options": [
+            "JavaScript",
+            "Tables",
+            "Rows and Columns (12-column layout)",
+            "CSS Flexbox only"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 9,
+        "question": "How many ways can CSS be added to a project?",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 10,
+        "question": "What does the <meta charset=\"UTF-8\"> tag do?",
+        "options": [
+            "Sets the font to UTF",
+            "Sets the page’s character encoding",
+            "Loads UTF styles",
+            "Nothing"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 11,
+        "question": "If the ratio of boys to girls in a class is 4:5 and there are 36 boys, how many girls are there?",
+        "options": [
+            "45",
+            "40",
+            "30",
+            "48"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 12,
+        "question": "Which unit is relative to the font-size of the element?",
+        "options": [
+            "px",
+            "em",
+            "%",
+            "rem"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 13,
+        "question": "What does display: flex; do?",
+        "options": [
+            "Hides an element",
+            "Makes the container use Flexbox layout",
+            "Makes text bold",
+            "Floats elements left"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 14,
+        "question": "What is 25% of 480?",
+        "options": [
+            "120",
+            "100",
+            "140",
+            "130"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 15,
+        "question": "What does the z-index property in CSS control?",
+        "options": [
+            "Background color",
+            "Stacking order",
+            "Font weight",
+            "Flex direction"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 16,
+        "question": "Which of these tags is a metadata tag in HTML?",
+        "options": [
+            "<script>",
+            "<link>",
+            "<meta>",
+            "<title>"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 17,
+        "question": "Which tag is used to create a hyperlink in HTML?",
+        "options": [
+            "<a>",
+            "<link>",
+            "<href>",
+            "<nav>"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 18,
+        "question": "What is a major difference between HTML4 and HTML5?",
+        "options": [
+            "HTML5 doesn’t support JavaScript",
+            "HTML5 uses XHTML rules",
+            "HTML5 introduces semantic elements like <article>, <section>, etc.",
+            "HTML4 supports video playback"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 19,
+        "question": "Which one is a semantic tag introduced in HTML5?",
+        "options": [
+            "<div>",
+            "<header>",
+            "<br>",
+            "<font>"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 20,
+        "question": "What does the position: relative; do in CSS?",
+        "options": [
+            "Removes the element from the document",
+            "Fixes element to screen",
+            "Positions relative to its normal position",
+            "Makes it float"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 21,
+        "question": "What is the default behavior of a block-level element?",
+        "options": [
+            "It only occupies the space of its content",
+            "It starts on a new line and takes up the full width",
+            "It stays inline with other elements",
+            "It floats to the right"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 22,
+        "question": "Which CSS Grid property defines the number of columns?",
+        "options": [
+            "grid-template-rows",
+            "grid-columns",
+            "grid-template-columns",
+            "columns"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 23,
+        "question": "What is the correct HTML5 doctype declaration?",
+        "options": [
+            "<!DOCTYPE html5>",
+            "<!DOCTYPE HTML PUBLIC>",
+            "<!DOCTYPE html>",
+            "<!html>"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 24,
+        "question": "What is the next number in the series: 2, 6, 12, 20, ?",
+        "options": [
+            "28",
+            "30",
+            "32",
+            "36"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 25,
+        "question": "A train running at 60 km/h covers a distance in 4 hours. What is the distance?",
+        "options": [
+            "180 km",
+            "200 km",
+            "240 km",
+            "260 km"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 26,
+        "question": "What does the target=\"_blank\" attribute do in an anchor tag?",
+        "options": [
+            "Opens the link in the same tab",
+            "Opens the link in a new tab or window",
+            "Makes the link download automatically",
+            "Scrolls to the top of the page"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 27,
+        "question": "Which class is used to create a responsive row in Bootstrap?",
+        "options": [
+            ".grid-row",
+            ".container",
+            ".row",
+            ".grid-container"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 28,
+        "question": "Which of the following best describes the Box Model in CSS?",
+        "options": [
+            "A way to create boxes using div",
+            "A model that describes different HTML versions",
+            "A concept used to layout elements using margin, border, padding, and content",
+            "A Flexbox structure"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 29,
+        "question": "Which CSS property changes the text color?",
+        "options": [
+            "background-color",
+            "text-color",
+            "font-color",
+            "color"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 30,
+        "question": "If 5 pens cost ₹75, how many pens can be bought for ₹300?",
+        "options": [
+            "10",
+            "15",
+            "20",
+            "25"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 31,
+        "question": "A shopkeeper buys a product for ₹800 and sells it for ₹1,000. What is the profit percentage?*",
+        "options": [
+            "20%",
+            "22.5%",
+            "25%",
+            "30%"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 32,
+        "question": "If the ratio of boys to girls in a class is 3:2 and there are 30 boys, how many girls are there?*",
+        "options": [
+            "15",
+            "20",
+            "18",
+            "25"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 33,
+        "question": "Which of the following CSS property specifies the look and design of an outline?*",
+        "options": [
+            "outline-style",
+            "outline-format",
+            "outline-font",
+            "none of the mentioned"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 34,
+        "question": "A number is increased by 20% and then decreased by 20%. What is the net percentage change?*",
+        "options": [
+            "0%",
+            "4%",
+            "2%",
+            "–4%"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 35,
+        "question": "Which of the following CSS property is used to make the text bold?*",
+        "options": [
+            "text-decoration: bold",
+            "font-weight: bold",
+            "font-style: bold",
+            "text-align: bold"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 36,
+        "question": "Which of the following values specifies the dotted border?*",
+        "options": [
+            "border-style: dot",
+            "border-style: dotted",
+            "border-dot",
+            "None of the above"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 37,
+        "question": "Which of the following CSS property is used to set the color of the text?*",
+        "options": [
+            "text-decoration",
+            "pallet",
+            "colour",
+            "color"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 38,
+        "question": "What does the z-index property in CSS control?*",
+        "options": [
+            "Background color",
+            "Stacking order",
+            "Font weight",
+            "Flex direction"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 39,
+        "question": "What is the default breakpoint for the col-md- class in Bootstrap?*",
+        "options": [
+            "1200px",
+            "576px",
+            "768px",
+            "992px"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 40,
+        "question": "Which class in Bootstrap applies a hover effect to a specific table row or cell?*",
+        "options": [
+            "Active",
+            "Hoverable",
+            "Highlight",
+            "Danger"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 41,
+        "question": "What will be the output of the following CSS code snippet? h1 {color: \"green\";}*",
+        "options": [
+            "nothing happens",
+            "error occurs",
+            "heading becomes dark-green",
+            "heading becomes green"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 42,
+        "question": "Which of the following box-sizing property value is described by width and height include content, padding, and borders?*",
+        "options": [
+            "border-box",
+            "content-box",
+            "content-box (duplicate)",
+            "none of the mentioned"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 43,
+        "question": "What is the simple interest on ₹1,000 at 10% per annum for 2 years?*",
+        "options": [
+            "₹100",
+            "₹200",
+            "₹150",
+            "₹250"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 44,
+        "question": "Which class is used to float an element to the right in Bootstrap?*",
+        "options": [
+            "float-left",
+            "align-right",
+            "float-right",
+            "pull-right"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 45,
+        "question": "What does the <meta charset=\"UTF-8\"> tag do?*",
+        "options": [
+            "Sets the font to UTF",
+            "Sets the page’s character encoding",
+            "Loads UTF styles",
+            "Nothing"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 46,
+        "question": "Which class is used to create a responsive row in Bootstrap?*",
+        "options": [
+            ".grid-row",
+            ".container",
+            ".row",
+            ".grid-container"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 47,
+        "question": "Which of the following is not the property of the CSS box model?*  The content must be placed within ________ in Bootstrap.*",
+        "options": [
+            "margin",
+            "color",
+            "width",
+            "height",
+            "Rows",
+            "Containers",
+            "Columns",
+            "None of the mentioned"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 48,
+        "question": "Which of the following is not an appropriate value for overflow element?* hidden auto scroll fixed",
+        "options": [],
+        "answer": ""
+    },
+    {
+        "id": 49,
+        "question": "Which of the following CSS Property controls how an element is positioned?*",
+        "options": [
+            "static",
+            "position",
+            "fix",
+            "set"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 50,
+        "question": "Which of the following CSS property defines the space between cells in a table?*",
+        "options": [
+            "border-spacing",
+            "border-style",
+            "border",
+            "none of the mentioned"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 51,
+        "question": "The average of 4 numbers is 25. If one number is 30, what is the average of the remaining three?*",
+        "options": [
+            "20",
+            "22",
+            "24",
+            "26"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 52,
+        "question": "Which of the following best describes the Box Model in CSS?*",
+        "options": [
+            "A way to create boxes using div",
+            "A model that describes different HTML versions",
+            "A concept used to layout elements using margin, border, padding, and content",
+            "A Flexbox structure"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 53,
+        "question": "What is the purpose of the card class in Bootstrap?*",
+        "options": [
+            "To create interactive buttons",
+            "To create a flexible content container with optional headers and footers",
+            "To apply borders to an element",
+            "To align text within a grid"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 54,
+        "question": "Which of the following bootstrap styles can be used to create a default progress bar?*",
+        "options": [
+            ".nav-progress",
+            ".link-progress-bar",
+            ".progress, .progress-bar",
+            "All of the mentioned"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 55,
+        "question": "Which unit is relative to the font-size of the element?*",
+        "options": [
+            "px",
+            "em",
+            "%",
+            "rem"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 56,
+        "question": "Which of the following property is used to align the text in a table?*",
+        "options": [
+            "text-align",
+            "align",
+            "text",
+            "none of the mentioned"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 57,
+        "question": "A can complete a task in 10 days and B can do it in 15 days. How long will they take if they work together?*",
+        "options": [
+            "6 days",
+            "7.5 days",
+            "5 days",
+            "6.67 days"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 58,
+        "question": "A train travels 180 km in 3 hours. What is its average speed?*",
+        "options": [
+            "60 km/h",
+            "90 km/h",
+            "45 km/h",
+            "30 km/h"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 59,
+        "question": "Which of the following property allows a marquee to be used in the case of a text-overflow?* What is 3/5 of 250? *  How does the class col-6 affect the width of a column in a Bootstrap grid? *  Which framework is Bootstrap built on? *  How do Bootstrap’s utility classes for visibility help in responsive design? *  What is the purpose of the Bootstrap class row? *  How can you make a video responsive in Bootstrap so it maintains aspect ratio as the viewport changes? *  A man can complete a work in 15 days. In how many days will 3 men complete the same work? *  What does the md in Bootstrap’s grid class .col-md-4 stand for? *  The average of 5 numbers is 48. What is the total sum? *  If a Bootstrap navbar is not responsive, what is a common oversight to check for? *  Which class is used to ensure that an image is responsive and scales with the parent element in Bootstrap? *   A rectangle has length 10 and breadth 6. What is the area? *  Which class adds a responsive horizontal margin in Bootstrap? *  Which class adjusts the alignment of elements within a column in Bootstrap’s grid system? *  If 25% of a number is 30, then what is the number? *  What is the purpose of the Bootstrap “container” class? *  What type of design approach does Bootstrap emphasize? *  What does the col- prefix in Bootstrap indicate? *  Find the next number in the series: 2, 6, 12, 20, ? *  Bootstrap’s grid system is based on how many columns? *  Bootstrap is mainly used for: *  Which company originally developed Bootstrap? *  A train travels at 60 km/h. How far will it go in 2 hours 30 minutes? *  What is the primary function of Bootstrap’s responsive classes? *  How do you programmatically hide a modal using Bootstrap’s JavaScript API? *  12 men can complete a task in 6 days. How many men are needed to complete it in 4 days? *  Which of the following Bootstrap styles can be used to create a default progress bar? *  What is a key strategy when using Bootstrap to create a web design that adjusts to multiple device orientations? *  What is the advantage of using Bootstrap’s precompiled feature? *  Which Bootstrap feature provides the ability to hide or show content based on screen size? *",
+        "options": [
+            "overflow-marquee",
+            "overflow-style",
+            "overflow-text",
+            "none of the mentioned",
+            "130",
+            "150",
+            "125",
+            "120",
+            "Spans half of the screen",
+            "Spans one-sixth of the screen",
+            "Spans six pixels wide",
+            "None of the above",
+            "CSS",
+            "JavaScript",
+            "PHP",
+            "None of the above",
+            "By hiding or showing elements at specific breakpoints",
+            "By changing color schemes",
+            "By resizing elements",
+            "By changing font sizes",
+            "To align text",
+            "To create a horizontal grouping of columns",
+            "To set borders",
+            "To add padding",
+            "Wrap the video in a container with the .embed-responsive class",
+            "Use the .video-responsive class",
+            "Use the .video-scale class",
+            "Apply .aspect-ratio to the video",
+            "5 days",
+            "45 days",
+            "15 days",
+            "10 days",
+            "Medium devices",
+            "Medium density",
+            "Medium display",
+            "Medium design",
+            "238",
+            "248",
+            "240",
+            "250",
+            "Missing viewport meta tag",
+            "Incorrect CSS link",
+            "Outdated Bootstrap version",
+            "All of the above",
+            ".img-responsive",
+            ".img-scale",
+            ".img-fluid",
+            ".responsive-img",
+            "60",
+            "16",
+            "32",
+            "40",
+            ".mx-auto",
+            ".mx-responsive",
+            ".mx-width",
+            ".mx-fill",
+            ".align-items-start",
+            ".align-items-end",
+            ".justify-content-center",
+            ".row-align",
+            "100",
+            "110",
+            "120",
+            "150",
+            "To enhance text readability",
+            "To manage server requests",
+            "To structure the layout",
+            "To style images",
+            "Content-first",
+            "Mobile-first",
+            "Graphics-first",
+            "None of the above",
+            "Column control",
+            "Container sizing",
+            "Color adjustment",
+            "Cursor change",
+            "28",
+            "30",
+            "32",
+            "36",
+            "10",
+            "12",
+            "14",
+            "16",
+            "Server-side operations",
+            "Network security",
+            "Front-end development",
+            "Data analysis",
+            "Google",
+            "Twitter",
+            "Facebook",
+            "Microsoft",
+            "120 km",
+            "130 km",
+            "150 km",
+            "180 km",
+            "To add animations to elements",
+            "To dynamically change the layout based on screen size",
+            "To enhance security features",
+            "To integrate third-party APIs",
+            "$('#myModal').modal('hide')",
+            "$('#myModal').hide()",
+            "$('#myModal').close()",
+            "$('.modal').hide()",
+            "8",
+            "18",
+            "20",
+            "16",
+            ".nav-progress",
+            ".link-progress-bar",
+            ".progress, .progress-bar",
+            "All of the mentioned",
+            "Using fixed-width containers",
+            "Using fluid containers",
+            "Using absolute positioning",
+            "Using static positioning",
+            "Faster server response",
+            "Easier debugging",
+            "Quicker deployment",
+            "Enhanced security",
+            "Data-binding",
+            "Responsive utilities",
+            "Ajax components",
+            "None of the above"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 60,
+        "question": "If 5 men or 7 women can complete a piece of work in 10 days, how many days will 10 men and 14 women take to complete the same work?*  Variables declared with let are:",
+        "options": [
+            "5 days",
+            "10 days",
+            "15 days",
+            "20 days",
+            "Function-scoped",
+            "Block-scoped",
+            "Globally scoped always",
+            "Hoisted and initialized with undefined"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 61,
+        "question": "Which method is used to convert an object into a JSON string?*",
+        "options": [
+            "JSON.parse()",
+            "JSON.stringify()",
+            "toString()",
+            "Object.stringify()"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 62,
+        "question": "Which statement is true about const in JavaScript?*",
+        "options": [
+            "const variables cannot be reassigned",
+            "const objects cannot have their properties modified",
+            "const is function-scoped",
+            "const variables are hoisted with initialization"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 63,
+        "question": "What will be the output?  var x = 5; (function() { console.log(x); var x = 10; })(); ```*",
+        "options": [
+            "5",
+            "10",
+            "undefined",
+            "ReferenceError"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 64,
+        "question": "What is currying in JavaScript?*",
+        "options": [
+            "Breaking a function into nested functions that take one argument each",
+            "Chaining promises together",
+            "Using arrow functions only",
+            "Loop optimization"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 65,
+        "question": "Which statement is correct?*",
+        "options": [
+            "for...in iterates over values in an array",
+            "for...of iterates over object keys",
+            "for...in iterates over object keys",
+            "Both A & B"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 66,
+        "question": "What is the output?  const arr = [1, 2, 3]; const copy = arr; copy.push(4); console.log(arr); ```*",
+        "options": [
+            "[1, 2, 3]",
+            "[1, 2, 3, 4]",
+            "Error",
+            "undefined"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 67,
+        "question": "The average of 5 consecutive even numbers is 24. What is the largest number?*",
+        "options": [
+            "26",
+            "28",
+            "30",
+            "32"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 68,
+        "question": "What does Promise.resolve(5) return?*",
+        "options": [
+            "5",
+            "Promise with value 5",
+            "undefined",
+            "Error"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 69,
+        "question": "What is the output?  async function foo() { return 10; } foo().then(console.log); ```*",
+        "options": [
+            "10",
+            "Promise {10}",
+            "undefined",
+            "Error"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 70,
+        "question": "Which operator is used to compare both value and type?*",
+        "options": [
+            "==",
+            "=",
+            "===",
+            ":="
+        ],
+        "answer": ""
+    },
+    {
+        "id": 71,
+        "question": "What will this code print?  console.log(2 + \"2\" - 2); ```*",
+        "options": [
+            "\"22\"",
+            "20",
+            "0",
+            "NaN"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 72,
+        "question": "Which of the following is true about async/await?*",
+        "options": [
+            "await can be used only inside async function",
+            "await blocks execution completely",
+            "async automatically retries failed promises",
+            "async makes a function synchronous"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 73,
+        "question": "Which of these can be used to define an Immediately Invoked Function Expression (IIFE)?*",
+        "options": [
+            "(function() {})();",
+            "function() {}();",
+            "function myFunc() {};",
+            "None"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 74,
+        "question": "A man spends 1/3 of his salary on rent, 1/5 on food, and the rest saves ₹2000. What is his salary?*",
+        "options": [
+            "₹3000",
+            "₹6000",
+            "₹7500",
+            "₹9000"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 75,
+        "question": "A train 180 m long passes a pole in 18 seconds. What is the speed of the train in km/h?*",
+        "options": [
+            "32 km/h",
+            "36 km/h",
+            "40 km/h",
+            "50 km/h"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 76,
+        "question": "What will be logged?  for (var i = 0; i < 3; i++) { setTimeout(() => console.log(i), 100); } ```*",
+        "options": [
+            "0 1 2",
+            "3 3 3",
+            "0 0 0",
+            "Error"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 77,
+        "question": "What is the result of typeof null in JavaScript?*",
+        "options": [
+            "object",
+            "null",
+            "undefined",
+            "number"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 78,
+        "question": "Which method permanently binds a function to a given object?*",
+        "options": [
+            "call()",
+            "apply()",
+            "bind()",
+            "attach()"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 79,
+        "question": "Which of the following is not a primitive data type in JavaScript?*",
+        "options": [
+            "String",
+            "Object",
+            "Number",
+            "Boolean"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 80,
+        "question": "What is the output?  console.log(\"A\"); setTimeout(() => console.log(\"B\"), 0); console.log(\"C\"); ```*",
+        "options": [
+            "A B C",
+            "A C B",
+            "B A C",
+            "C B A"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 81,
+        "question": "Which of the following is falsy in JavaScript?*  If the ratio of ages of A and B is 4:5 and after 5 years it will be 5:6, then the present age of A is: *",
+        "options": [
+            "\"false\"",
+            "[]",
+            "0",
+            "{}",
+            "15 years",
+            "20 years",
+            "25 years",
+            "30 years"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 82,
+        "question": "What is typeof NaN?*",
+        "options": [
+            "NaN",
+            "undefined",
+            "number",
+            "object"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 83,
+        "question": "What is the output?  console.log([1, 2] + [3, 4]); ```*",
+        "options": [
+            "[1,2,3,4]",
+            "\"1,23,4\"",
+            "\"1,23,4\" (string)",
+            "\"1,23,4\" (joined string)"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 84,
+        "question": "What is the output?  const obj = { a: 1, b: 2 }; const copy = obj; copy.a = 99; console.log(obj.a); ```*",
+        "options": [
+            "1",
+            "2",
+            "99",
+            "undefined"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 85,
+        "question": "Which of the following is not true about arrow functions?*",
+        "options": [
+            "They don’t have their own this",
+            "They cannot be used as constructors",
+            "They support arguments object",
+            "They provide shorter syntax"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 86,
+        "question": "Which method returns a new array without modifying the original?*  The event loop in JavaScript is responsible for:",
+        "options": [
+            "push()",
+            "splice()",
+            "slice()",
+            "pop()",
+            "Memory allocation",
+            "Executing async callbacks",
+            "File I/O",
+            "Compiling JS"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 87,
+        "question": "Which keyword is used to create an object from a class?",
+        "options": [
+            "create",
+            "object",
+            "new",
+            "make"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 88,
+        "question": "A man points to a lady and says, \"She is the daughter of my grandfather’s only son.\" Who is the lady?",
+        "options": [
+            "Sister",
+            "Cousin",
+            "Daughter",
+            "Aunt"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 89,
+        "question": "Which method inside a class is automatically called when a new object is created?",
+        "options": [
+            "init()",
+            "start()",
+            "constructor()",
+            "begin()"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 90,
+        "question": "Which statement is true about const in JavaScript?",
+        "options": [
+            "const variables cannot be reassigned",
+            "const objects cannot have their properties modified",
+            "const is function-scoped",
+            "const variables are hoisted with initialization"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 91,
+        "question": "What is a closure?",
+        "options": [
+            "Function inside another function",
+            "Function with access to outer scope even after execution",
+            "Self-executing function",
+            "None of the above"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 92,
+        "question": "Which statement is correct?",
+        "options": [
+            "for...in iterates over values in an array",
+            "for...of iterates over object keys",
+            "for...in iterates over object keys",
+            "Both a & b"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 93,
+        "question": "Why are closures useful?  A train 200 m long crosses a platform 300 m long in 50 sec. Find its speed.",
+        "options": [
+            "To create private variables",
+            "To reuse variables outside their scope",
+            "For data encapsulation",
+            "All of the above",
+            "36 km/h",
+            "72 km/h",
+            "54 km/h",
+            "90 km/h"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 94,
+        "question": "What is the output of the following code?  console.log(10/0);",
+        "options": [
+            "infinity",
+            "10",
+            "0",
+            "none of the above"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 95,
+        "question": "What is the output of the following code?  console.log(Number(\"abc\"));",
+        "options": [
+            "NaN",
+            "0",
+            "undefined",
+            "none of the above"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 96,
+        "question": "What is the difference between function declaration and function expression?  Difference between null and undefined:",
+        "options": [
+            "Declaration is hoisted, expression is not",
+            "Expression is hoisted, declaration is not",
+            "Both are hoisted",
+            "None of the above",
+            "Both are same",
+            "null = assigned empty value, undefined = not assigned",
+            "undefined is object, null is primitive",
+            "none of above"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 97,
+        "question": "Which of the following cannot be used as a constructor?  A closure in JavaScript is:",
+        "options": [
+            "function declaration",
+            "function expression",
+            "arrow function",
+            "none of above",
+            "A function bundled with its lexical environment",
+            "A block of code executed immediately",
+            "A function without return statement",
+            "A global variable"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 98,
+        "question": "Ratio of ages of A and B is 3:5. After 10 years, ratio becomes 2:3. What are their present ages?  In JavaScript, objects are a collection of:",
+        "options": [
+            "15, 25",
+            "20, 30",
+            "30, 50",
+            "10, 15",
+            "Values only",
+            "Key-value pairs",
+            "Arrays",
+            "Functions only"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 99,
+        "question": "Which keyword is used to define a class in JavaScript?",
+        "options": [
+            "object",
+            "define",
+            "class",
+            "struct"
+        ],
+        "answer": ""
+    },
+    {
+        "id": 100,
+        "question": "What is the default return value of a function if no return is specified?",
+        "options": [
+            "0",
+            "null",
+            "undefined",
+            "false"
+        ],
+        "answer": ""
+    }
+]
